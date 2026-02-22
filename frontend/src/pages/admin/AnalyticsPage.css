@@ -1,0 +1,61 @@
+.analytics-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.analytics-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xl);
+  cursor: default;
+}
+
+.analytics-stat:hover {
+  transform: translateY(-2px);
+}
+
+.analytics-stat-icon {
+  color: var(--color-secondary);
+}
+
+.analytics-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.analytics-stat-label {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.analytics-section {
+  margin-top: var(--spacing-lg);
+}
+
+.engagement-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 120px;
+}
+
+.engagement-fill {
+  height: 6px;
+  background: linear-gradient(90deg, var(--color-danger), var(--color-warning), var(--color-success));
+  border-radius: var(--radius-full);
+  flex: 1;
+  max-width: 80px;
+  transition: width var(--transition-normal);
+}
+
+.engagement-text {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  min-width: 32px;
+}
